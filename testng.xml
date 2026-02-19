@@ -1,0 +1,15 @@
+
+
+<suite name="Screenshot Suite"> 
+
+  <test name="Screenshot Tests"> 
+
+    <classes> 
+
+      <class name="demo.screenshot.screenshottest"/> 
+
+    </classes> 
+
+  </test> 
+
+</suite> 
